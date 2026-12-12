@@ -67,6 +67,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-started-a-part-time-research-internship-at-roblox-mentored-by-guande-he",
           title: 'I started a part-time research internship at Roblox, mentored by Guande He.',
           description: "",
+          section: "News",},{id: "news-excited-to-release-ar-video-flowmap-our-paper-shows-how-to-reduce-drift-and-improve-motion-in-few-step-autoregressive-video-models",
+          title: 'Excited to release AR Video FlowMap! Our paper shows how to reduce drift...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
