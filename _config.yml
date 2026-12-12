@@ -318,6 +318,7 @@ filtered_bibtex_keywords:
     preview,
     published,
     selected,
+    show_all_authors,
     slides,
     supp,
     video,
