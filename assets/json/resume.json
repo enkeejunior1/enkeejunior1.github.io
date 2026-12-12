@@ -18,6 +18,16 @@
   },
   "work": [
     {
+      "name": "Roblox",
+      "position": "Research Intern (Video Generation)",
+      "location": "USA",
+      "url": "https://corp.roblox.com/",
+      "startDate": "2026-07",
+      "endDate": "2027-05",
+      "summary": "Improving efficient distillation methods for real-time video generation.",
+      "highlights": []
+    },
+    {
       "name": "SONY AI",
       "position": "Research Intern (Music Foundation Model, Deep Generative Model)",
       "url": "https://ai.sony/",
@@ -99,6 +109,20 @@
   ],
   "certificates": [],
   "publications": [
+    {
+      "name": "π²-Flow: Analyzing and Improving π-Flow",
+      "publisher": "Preprint (arXiv:2612.15428)",
+      "releaseDate": "2026-12-09",
+      "url": "https://enkeejunior1.github.io/pi2-flow/",
+      "summary": "Yong-Hyun Park, Guande He, Jiatao Gu, Xun Huang"
+    },
+    {
+      "name": "Analyzing and Improving FlowMap Distillation of Autoregressive Video Models",
+      "publisher": "Preprint (arXiv:2611.31164)",
+      "releaseDate": "2026-11-23",
+      "url": "https://enkeejunior1.github.io/ar-video-flowmap/",
+      "summary": "Yong-Hyun Park, Guande He, Joon Hyeok Kim, Hansheng Chen, Kaifan Yu, Chaoqi Luo, Xun Huang, Jiatao Gu"
+    },
     {
       "name": "Direct Unlearning Optimization for Robust and Safe Text-to-Image Models",
       "publisher": "NeurIPS 2024",
