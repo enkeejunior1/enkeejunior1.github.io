@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Excited to release [AR Video FlowMap](https://enkeejunior1.github.io/ar-video-flowmap/)! Our [paper](https://arxiv.org/abs/2611.31164) shows how to reduce drift and improve motion in few-step autoregressive video models.
+Excited to release [AR Video FlowMap](https://enkeejunior1.github.io/ar-video-flowmap/)! [Few-step AR video generation without DMD](https://arxiv.org/abs/2611.31164). Hooray! 🎉 (Mentor: [Guande He](https://guandehe.github.io/))
